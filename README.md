@@ -24,4 +24,5 @@ Each class is evaluated across two scenarios:
 | **Organizational** | Library Department |
 | **Data** | `Estudiante` (Student), `Prestamo` (Loan), and `Informe` (Report) classes |
 | **Procedures** | 8-day loan period; **$1,000** per day for the first 5 overdue days, and **$2,000/day** from day 6 onward |
-| **Applications** | `Biblioteca.java` |
+| **Applications** | "Library.java" |
+| **Applications** | "Library.cpp" |
